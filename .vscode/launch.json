@@ -1,0 +1,20 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Panvoy: Debug parse_jrpn_url",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "poethepoet",
+      "args": [
+        "parse_jrpn_url",
+        "https://jrpn.jovial.com/run/index.html?state=foo"
+      ],
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    }
+  ]
+}
